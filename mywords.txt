@@ -1,0 +1,9 @@
+  GNU nano 8.3                                               mywords.txt                                                         
+password
+admin
+123456
+password123
+kali123
+test123
+
+
